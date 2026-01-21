@@ -183,3 +183,11 @@ L’interface utilisateur doit être claire et agréable à utiliser. En effet, 
 L’application doit être produite en utilisant les technologies web et permettre une bonne communication avec le clavier cubique. Les données de performance doivent être stockées localement ou dans une base de données. L’application doit être responsive et fonctionnelles sur différents navigateurs.
 
 Le projet doit aboutir à un prototype fonctionnel comprenant l’ensemble des exercices, un système de mesure de performance, un tableau de bord de la progression et des résultats ainsi qu’une documentation complète. 
+
+---
+
+# Outils équivalents
+
+Tap Touche
+Monkey Type
+KTouch
