@@ -8,12 +8,12 @@ Création du planning et du cahier des charges et exploration des outils équiva
 ## Semaine 2
 Définir ce que l’application doit entraîner et comment elle l’entraîne
 
-### • Analyser les besoins d’apprentissage
+### Analyser les besoins d’apprentissage
 Identifier les compétences à développer : vitesse, précision, mémorisation du cube.  
 Définir les niveaux de difficulté (facile/intermédiaire/difficile)  
 Déterminer la progression de l’apprentissage (lettres, mots, phrases, temps).
 
-### • Types d’exercices (le but est d’améliorer la fluidité de l’écriture et du maniement du clavier)
+### Types d’exercices (le but est d’améliorer la fluidité de l’écriture et du maniement du clavier)
 **Lettres**  
 - Focus sur certaines lettres en particulier/côtés du clavier cubique  
 
@@ -26,11 +26,11 @@ Déterminer la progression de l’apprentissage (lettres, mots, phrases, temps).
 **Jeu**  
 - Rendre l’ensemble de l’apprentissage ludique après la pratique des autres exercices. Constitué de phrases longues et pourquoi pas des paragraphes. Chronométré, avec un score en fonction du nombre d’erreurs et le temps de frappe.
 
-### • Définir ce que l’on va mesurer pour déterminer la performance dans le jeu
-Nombre de mots par minutes  
-La consistance (pourcentage d’erreur : retour en arrière, lettres effacées…)  
-Courbe de progression en fonction des scores précédents  
-Score global  
+### Définir ce que l’on va mesurer pour déterminer la performance dans le jeu
+- Nombre de mots par minutes  
+- La consistance (pourcentage d’erreur : retour en arrière, lettres effacées…)  
+- Courbe de progression en fonction des scores précédents  
+- Score global  
 
 ---
 
