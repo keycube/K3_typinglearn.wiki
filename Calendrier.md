@@ -24,13 +24,13 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 ## Semaine 3
 Définir le parcours de l’utilisateur dans l’application
 
-#### Créer le parcours de l’utilisateur
+* Créer le parcours de l’utilisateur
 > Accueil, choix de l’exercice, résultat
 
-#### Définir l’encodage visuel du score
+* Définir l’encodage visuel du score
 > Couleur du score (rouge, orange, vert) en fonction du nombre d’erreur déterminé par un seuil.
 
-#### Choix des technologiques utilisées pour l’application
+* Choix des technologiques utilisées pour l’application
 > Backend, frontend, librairie
 
 ## Semaine 4
