@@ -22,16 +22,14 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 - Score global  
 
 ## Semaine 3
-Définir le parcours de l’utilisateur dans l’application
+#### Définir le parcours de l’utilisateur dans l’application
 
 * Créer le parcours de l’utilisateur
-> Accueil, choix de l’exercice, résultat
-
+  > Accueil, choix de l’exercice, résultat
 * Définir l’encodage visuel du score
-> Couleur du score (rouge, orange, vert) en fonction du nombre d’erreur déterminé par un seuil.
-
+  > Couleur du score (rouge, orange, vert) en fonction du nombre d’erreur déterminé par un seuil.
 * Choix des technologiques utilisées pour l’application
-> Backend, frontend, librairie
+  > Backend, frontend, librairie
 
 ## Semaine 4
 * Maquette et architecture de l’application  
