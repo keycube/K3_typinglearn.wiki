@@ -29,5 +29,12 @@
 * Application responsive et fonctionnelle sur différents navigateurs
 * Librairies (ex: [Bootstrap](https://getbootstrap.com/), …)
 
+### Attentes
 
-Le projet doit aboutir à un prototype fonctionnel comprenant une session de trente minutes avec une difficulté progressive, un système de mesure de performance, un tableau de bord de la progression ainsi qu’une documentation complète. 
+* Prototype fonctionnel
+* Une session de trente minutes
+* Une difficulté progressive
+* Un système de mesure de performance
+* Un tableau de bord de la progression
+* Une documentation complète
+
