@@ -6,8 +6,8 @@ Définir ce que l’application doit entraîner et comment elle l’entraîne
 
 #### Analyser les besoins d’apprentissage
 * Identifier les compétences à développer : vitesse, précision, mémorisation du cube.  
-* Définir les niveaux de difficulté (facile/intermédiaire/difficile)  
-* Déterminer la progression de l’apprentissage (lettres, mots, phrases, temps).
+* Définir les niveaux de difficulté progressifs (facile/intermédiaire/difficile)  
+* Déterminer la progression de l’apprentissage (lettres, mots, phrases).
 
 #### Types d’exercices 
 Le but est d’améliorer la fluidité de l’écriture et du maniement du clavier
@@ -15,25 +15,25 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 - Focus sur des mots plus ou moins long ayant des lettres appartenant à des côtés différents du cube  
 - Focus sur des séquences de mots plus ou moins longue en fonction de la difficulté. Permet d’entraîner sur la longueur.  
 
-#### Définir ce que l’on va mesurer pour déterminer la performance dans le jeu
-- Nombre de mots par minutes  
-- La consistance (pourcentage d’erreur : retour en arrière, lettres effacées…)  
-- Courbe de progression en fonction des scores précédents  
-- Score global  
+#### Définir ce que l’on va mesurer pour déterminer la performance 
+- Nombre de mots par minutes
+- Temps de réaction (latence entre les frappes)  
+- Taux d'erreur
+- Courbe de performance de la 1ère à la 30ème minutes de pratique 
 
 ## Semaine 3
 #### Définir le parcours de l’utilisateur dans l’application
 
 * Créer le parcours de l’utilisateur
-  > Accueil, choix de l’exercice, résultat
+  > Accueil, début de la session de 30 min, résultat
 * Définir l’encodage visuel du score
   > Couleur du score (rouge, orange, vert) en fonction du nombre d’erreur déterminé par un seuil.
 * Choix des technologiques utilisées pour l’application
-  > Backend, frontend, librairie
+  > Frontend, librairie
 
 ## Semaine 4
 * Maquette et architecture de l’application  
-* Dessiner chaque espace de l’application (accueil, choix des jeux, résultat)  
+* Dessiner chaque espace de l’application (accueil, résultat)  
 * Définir la disposition des éléments (menu)  
 * Tester l’enchaînement des pages de l’application pour l’utilisateur
 
@@ -45,21 +45,17 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 
 ## Semaine 5
 * Réalisation de la base de l’application (fondations)  
-* Créer un premier écran d’accueil minimal  
-* Intégrer la communication avec le clavier cubique  
-* Tester la réception des touches en temps réel  
-* Mesurer le temps entre chaque frappe  
+* Créer un premier écran d’accueil minimal 
+* Mettre en place les premiers indicateurs de performance (semaine 2)
 
 ## Semaine 6
-Développement des exercices
+Développement des exercices progressifs
 
 #### Exercice 1 : Lettres
 - Créer des mots/phrases qui permettent de travailler une certaine lettre  
-- Calcul du temps de frappe pour chaque caractères ainsi que les erreurs  
 
 #### Exercice 2 : Mots
 - Génération de mots de plus en plus compliqué et long  
-- Calcul du temps par mots, total et des erreurs  
 - Intégrer les exercices à la structure de l’application  
 
 ## Semaine 7
@@ -67,14 +63,14 @@ Exercices avancés
 
 #### Exercice 3 : Phrases
 - Suites de phrases plus ou moins longues avec de la ponctuation  
-- Retour à la ligne pour que la phrase tapée puisse rentrer dans la largeur de l’écran  
+- Retour à la ligne pour que la phrase tapée puisse rentrer dans la largeur de l’écran 
+- Publication avec GitHub Page 
 
 ## Semaine 8
 * Progression et sauvegarde  
 * Sauvegarde des résultats de l’utilisateur  
 * Création du tableau de bord  
 * Progression entre chaque tentative  
-* Comparaison entre exercices  
 
 ## Semaine 9
 * Interface utilisateur complète  
@@ -100,15 +96,14 @@ Exercices avancés
 ## Semaine 12
 ##### Premier test  
 Faire tester l’application  
-- Exercice simple  
-- Exercice avancé  
+- Réalisation d'une session de 30 min
 - Navigation  
 - Déterminer ce qui ne va pas ou s’il y a des confusions, bug pour l’utilisateur  
 
 ## Semaine 13
 * Améliorations  
 * Correction des bugs critiques  
-* Amélioration des exercices trop difficiles  
+* Amélioration la progression de la difficulté si besoin  
 * Ajustement du tableau de bords des performances/résultats si nécessaire  
 
 ## Semaine 14
