@@ -12,12 +12,22 @@
 
 ### Performance (indicateurs clefs de la performance)
 
-* Vitesse de frappe.
+* Vitesse de frappe (nombre de mots par minute)
+* Temps de réaction (latence entre les frappes)
 * Taux d'erreur
+* Courbe de performance finale de la 1ère à la 30ème minutes de pratique
+
+### Interface
+
+* Claire et agréable à utiliser
+* Navigation fluide
+* Mettre en avant les éléments essentiels (texte à taper, erreurs commises)
+
+### Technologies
+
+* Technologies web
+* Application responsive et fonctionnelle sur différents navigateurs
+* Librairies (ex:[Bootstrap](https://getbootstrap.com/), …)
 
 
-L’interface utilisateur doit être claire et agréable à utiliser. En effet, elle doit permettre une navigation fluide entre les différentes pages : accueil, choix des exercices, résultats et tableau de bord. L’affichage doit mettre en valeur les éléments essentiels, notamment les mots ou phrases à taper et les erreurs commises. L’application doit également proposer à l’utilisateur une personnalisation comme l’ajustement de la difficulté.
-
-L’application doit être produite en utilisant les technologies web et permettre une bonne communication avec le clavier cubique. Les données de performance doivent être stockées localement ou dans une base de données. L’application doit être responsive et fonctionnelles sur différents navigateurs.
-
-Le projet doit aboutir à un prototype fonctionnel comprenant l’ensemble des exercices, un système de mesure de performance, un tableau de bord de la progression et des résultats ainsi qu’une documentation complète. 
+Le projet doit aboutir à un prototype fonctionnel comprenant une session de trente minutes avec une difficulté progressive, un système de mesure de performance, un tableau de bord de la progression ainsi qu’une documentation complète. 
