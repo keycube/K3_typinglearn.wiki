@@ -27,7 +27,7 @@
 
 * Technologies web
 * Application responsive et fonctionnelle sur différents navigateurs
-* Librairies (ex:[Bootstrap](https://getbootstrap.com/), …)
+* Librairies (ex: [Bootstrap](https://getbootstrap.com/), …)
 
 
 Le projet doit aboutir à un prototype fonctionnel comprenant une session de trente minutes avec une difficulté progressive, un système de mesure de performance, un tableau de bord de la progression ainsi qu’une documentation complète. 
