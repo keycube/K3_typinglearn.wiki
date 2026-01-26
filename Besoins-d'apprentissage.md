@@ -7,7 +7,7 @@
 
 ## Exercices
 
-Une session dure trente minutes. Elle commence quand l'utilisateur appuie sur le bouton "commencer". 
+Une session dure trente minutes. Elle commence quand l'utilisateur appuie sur le bouton "commencer". Le passage d'un exercice à l'autre n'est pas notifié. Cela ce fait progressivement. L'utilisateur ne peut pas sélectionner les exercices.
 
 ### Lettres/ Mots
 
@@ -16,8 +16,6 @@ Une session dure trente minutes. Elle commence quand l'utilisateur appuie sur le
 
   > Ex: chat, rapport, porte, école, manuellement, château, serpent, ... 
 
-
-#### Le passage d'un exercice à l'autre n'est pas notifié. Cela ce fait progressivement. L'utilisateur ne peut pas sélectionner les exercices.
 
 ### Phrases
 
