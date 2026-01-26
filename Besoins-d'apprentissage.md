@@ -27,4 +27,4 @@ Une session dure trente minutes. Elle commence quand l'utilisateur appuie sur le
 
   > Ex: Il fait beau. Une phrase commence par une majuscule et fini par un point. 
 
-  > Ex: La maison bleue, au bout de la rue, est abandonnée. Mon frère ma raconte qu'elle est hantée, mais j'ai du mal à le croire car je n'y ai jamais vu aucuns fantômes.
+  > Ex: La maison bleue, au bout de la rue, est abandonnée. Mon frère ne cesse de me raconter qu'elle est hantée, mais j'ai du mal à le croire car je n'y ai jamais vu aucuns fantômes.
