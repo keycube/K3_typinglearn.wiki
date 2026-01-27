@@ -9,8 +9,23 @@
 
 ### Nombre de mots par minutes
 
+* Chaque mot est délimité par un espace donc le nombre total de mots= nb espaces + 1
+* Nb mot/min= (nb espaces + 1)/ durée(en minutes)
+
 ### Temps de réaction
+
+* Enregistrement de l'heure de la frappe (un timestamp)
+* Temps de réaction entre 2 frappes: Temps 2 - Temps 1
+* Cela permet ensuite de calculer le temps de réaction moyen par exemple
 
 ### Taux d'erreur
 
+* Erreur comprend: lettre incorrect, retour en arrière, lettre manquante ou en trop
+* (Nb erreurs/nb total de frappes)*100
+
 ### Courbe de performance
+
+* Session divisée en intervalles de 5 minutes par exemple
+* Pour chaque intervalles: Nb de mots par minutes, temps de réaction et taux d'erreurs
+* Une courbe pour représenter l'évolution de chaque indicateur tout au long des 30 min
+* Abscisses: temps en minutes; Ordonnées: indicateur
