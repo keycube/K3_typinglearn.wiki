@@ -2,15 +2,16 @@
 
 * Nombre de mots par minutes
 * Temps de réaction (latence entre les frappes)
-* Taux d'erreur
+* Taux d'erreur (distance de Levenshtein)
 * Courbe de performance de la 1ère à la 30ème minutes de pratique
 
 ## Calculs
 
 ### Nombre de mots par minutes
 
-* Chaque mot est délimité par un espace donc le nombre total de mots= nb espaces + 1
-* Nb mot/min= (nb espaces + 1)/ durée(en minutes)
+* Un mot correspond à 5 caractères
+* Nb mot = Nb total caractères / 5
+* Nb mot / min = Nb mot / durée(en minutes)
 
 ### Temps de réaction
 
@@ -20,8 +21,9 @@
 
 ### Taux d'erreur
 
-* Erreur comprend: lettre incorrect, retour en arrière, lettre manquante ou en trop
-* (Nb erreurs/nb total de frappes)*100
+* Erreur : insertion, suppression, substitution
+* Le taux d'erreur sera mesuré par la distance de Levenshtein
+* Distance de Levenshtein: nombre minimal d'opérations nécessaire pour transformer une chaîne de caractères en une autre
 
 ### Courbe de performance
 
