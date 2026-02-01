@@ -31,6 +31,8 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 * Choix des technologiques utilisées pour l’application
   > Frontend, librairies
 
+**Livrable** : Flux d'utilisation (schéma et scénario écrit comprenant l'encodage visuel et le choix des technologies)
+
 ## Semaine 4
 * Maquette et architecture de l’application  
 * Dessiner chaque espace de l’application (accueil, résultat)  
@@ -43,10 +45,14 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 * Style des boutons  
 * Animations  
 
+**Livrable** : Maquette sur Figma et page wiki avec les détails de la chartre graphique
+
 ## Semaine 5
 * Réalisation de la base de l’application (fondations)  
 * Créer un premier écran d’accueil minimal 
 * Mettre en place les premiers indicateurs de performance (semaine 2)
+
+**Livrable** : Page d'accueil et implémentation des premiers indicateurs
 
 ## Semaine 6
 Développement des exercices progressifs
@@ -58,6 +64,8 @@ Développement des exercices progressifs
 - Génération de mots de plus en plus compliqué et long  
 - Intégrer les exercices à la structure de l’application  
 
+**Livrable** : Intégration des exercices dans l'application
+
 ## Semaine 7
 Exercices avancés
 
@@ -66,11 +74,15 @@ Exercices avancés
 - Retour à la ligne pour que la phrase tapée puisse rentrer dans la largeur de l’écran 
 - Publication avec GitHub Page 
 
+**Livrable** : Intégration de l'exercice dans l'application et publication sur GitHub Page
+
 ## Semaine 8
 * Progression et sauvegarde  
 * Sauvegarde des résultats de l’utilisateur  
 * Création du tableau de bord  
 * Progression entre chaque tentative  
+
+**Livrable** : Ajouter le système de sauvegarde et le tableau de bord minimal des résultats
 
 ## Semaine 9
 * Interface utilisateur complète  
@@ -80,10 +92,14 @@ Exercices avancés
 * Page de résultats détaillés  
 * Amélioration de l’accessibilité (couleur, contraste, taille de la police…)  
 
+**Livrable** : Interface complète et responsive, harmonisation des visuels et résultats détaillés 
+
 ## Semaine 10
 * Améliorer la fluidité du site  
 * Optimisation des animations  
 * Correction des bugs mineurs  
+
+**Livrable** : Optimisation des animations et corrections des bugs mineurs
 
 ## Semaine 11
 * Préparer l’application pour les tests  
@@ -93,6 +109,8 @@ Exercices avancés
 * Création d’un guide rapide pour les testeurs  
 * Vérification de la compatibilité navigateur  
 
+**Livrable** : Nettoyage du code et rédaction du guide utilisateur
+
 ## Semaine 12
 ##### Premier test  
 Faire tester l’application  
@@ -100,11 +118,15 @@ Faire tester l’application
 - Navigation  
 - Déterminer ce qui ne va pas ou s’il y a des confusions, bug pour l’utilisateur  
 
+**Livrable** : Rapport sur le wiki du premier test
+
 ## Semaine 13
 * Améliorations  
 * Correction des bugs critiques  
 * Amélioration la progression de la difficulté si besoin  
 * Ajustement du tableau de bords des performances/résultats si nécessaire  
+
+**Livrable** : Ajuster la difficulté si besoin et modifications si nécessaire
 
 ## Semaine 14
 ##### Second test  
@@ -112,7 +134,11 @@ Faire tester l’application
 * Derniers feedbacks  
 * Ajustements finaux  
 
+**Livrable** : Rapport sur le wiki du second test et ajustements finaux
+
 ## Semaine 15
 * Finalisation et livraison  
 * Corrections finales  
 * Mettre à jour la documentation de production de l’application et les explications pour l’utilisateur 
+
+**Livrable** : Version finale de l'application, documentation complète et guide utilisateur à jour
