@@ -1,4 +1,4 @@
-## Objectif
+## Objectifs
 
 * Concevoir et programmer une application web permettant d’entraîner des utilisateurs à taper plus rapidement sur un clavier cubique.
 * Apprentissage progressif au moyen d'une session de 30 minutes d'entraînement.
@@ -27,7 +27,7 @@
 
 * Technologies web
 * Application responsive et fonctionnelle sur différents navigateurs
-* Librairies (ex: [Bootstrap](https://getbootstrap.com/), …)
+* Librairies (ex : [Bootstrap](https://getbootstrap.com/), [Dexie](https://dexie.org/), …)
 
 ### Attentes
 
