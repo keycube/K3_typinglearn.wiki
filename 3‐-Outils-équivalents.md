@@ -40,6 +40,29 @@
 * Fonctionnalités personnalisables
 * Public visé : étudiants, individus souhaitant améliorer leur frappe au clavier
 
+**Expérience**
+
+* Interface simple
+* Exercices personnalisables (nombre de mots, temps, langue...)
+* Leaderbord des meilleurs scores 
+<img width="1688" height="809" alt="image" src="https://github.com/user-attachments/assets/a70f95fd-d555-4008-bd08-d9976d0d5d85" />
+
+
+**Positif**
+
+* Complètement gratuit
+
+**Négatif**
+
+* Interface difficile à comprendre
+* Plus des suites de mots que des phrases
+* Phrases ne veulent rien dire
+* Pas d'exercices spécifiques comme Tap Touche
+
+<img width="1707" height="636" alt="image" src="https://github.com/user-attachments/assets/ee0eee74-5ff7-49fe-87ec-765b8bc44916" />
+
+
+
 [Typing Club](https://www.typingclub.com/)
 
 * Plateforme en ligne pour l'entraînement de la dactylographie
