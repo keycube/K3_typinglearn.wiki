@@ -9,6 +9,7 @@
 **Expérience**
 
 * Interface claire, simple et agréable
+* Apprentissage encadré
 * Exercices spécifiques à la mémorisation du clavier
 * Différentes étapes : 
        1. Ligne du milieu (qsdfghjklm) 
@@ -43,6 +44,7 @@
 **Expérience**
 
 * Interface simple
+* Apprentissage libre
 * Exercices personnalisables (nombre de mots, temps, langue...)
 * Leaderbord des meilleurs scores 
 <img width="1688" height="809" alt="image" src="https://github.com/user-attachments/assets/a70f95fd-d555-4008-bd08-d9976d0d5d85" />
