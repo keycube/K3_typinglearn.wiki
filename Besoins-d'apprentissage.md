@@ -12,7 +12,7 @@ Une session dure trente minutes. Elle commence quand l'utilisateur appuie sur le
 ### Lettres/ Mots
 
 * Focus sur des lettres et des séquences de lettres en particulier (difficulté progressive)
-* Mots de plus en plus long: 5 court puis 5 long (à adapter en fonction du temps que l'utilisateur met à les taper pour que la session dure 30 min)
+* Mots de plus en plus long : 5 court puis 5 long (à adapter en fonction du temps que l'utilisateur met à les taper pour que la session dure 30 min)
 
   > Se référer à une base de données de mots comme [Corpus of Contemporary American English](https://www.english-corpora.org/coca/)
 
