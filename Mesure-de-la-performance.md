@@ -16,18 +16,18 @@
 ### Temps de réaction
 
 * Enregistrement de l'heure de la frappe (un timestamp)
-* Temps de réaction entre 2 frappes: Temps 2 - Temps 1
+* Temps de réaction entre 2 frappes : Temps 2 - Temps 1
 * Cela permet ensuite de calculer le temps de réaction moyen par exemple
 
 ### Taux d'erreur
 
 * Erreur : insertion, suppression, substitution
 * Le taux d'erreur sera mesuré par la distance de Levenshtein
-* Distance de Levenshtein: nombre minimal d'opérations nécessaire pour transformer une chaîne de caractères en une autre
+* Distance de Levenshtein : nombre minimal d'opérations nécessaire pour transformer une chaîne de caractères en une autre
 
 ### Courbe de performance
 
 * Session divisée en intervalles de 5 minutes par exemple
-* Pour chaque intervalles: Nb de mots par minutes, temps de réaction et taux d'erreurs
+* Pour chaque intervalles : Nb de mots par minutes, temps de réaction et taux d'erreurs
 * Une courbe pour représenter l'évolution de chaque indicateur tout au long des 30 min
-* Abscisses: temps en minutes; Ordonnées: indicateur
+* Abscisses : temps en minutes; Ordonnées : indicateur
