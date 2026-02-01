@@ -71,3 +71,26 @@
 * Accessible depuis un navigateur
 * Jeux, vidéos et suivi détaillé de la performance
 * Public visé : élèves, enseignant 
+
+**Expérience**
+
+* Interface simple
+* Version gratuite et payante
+* Apprentissage encadré
+* Similaire à Tap Touche 
+
+**Positif**
+
+* Version gratuite à accès à beaucoup d'exercice
+* Entraîne à la mémorisation du clavier
+* Exercices spécifiques (lettres, puis mots)
+* Tableau de bord des statistiques personnelles
+<img width="1877" height="781" alt="image" src="https://github.com/user-attachments/assets/1fa2974f-3841-4aef-99f4-d0e54ef30e21" />
+
+
+**Négatif**
+
+* Pub dans la version gratuite
+* Concentration trop longue sur les lettres avant de taper des mots
+<img width="1897" height="770" alt="image" src="https://github.com/user-attachments/assets/4c21dbcc-bcbf-4710-a434-6289e5d086e9" />
+
