@@ -18,6 +18,7 @@
 
  **Positif**
 
+* Choix de la langue et du clavier personnalisable
 * Permet de mémoriser la disposition de manière progressive
 * Contraintes de réussites pour passer d'un exercice à un autre
 * Analyse précise de notre performance sur chaque exercice (précision, caractères, durée, erreurs, vitesse)
