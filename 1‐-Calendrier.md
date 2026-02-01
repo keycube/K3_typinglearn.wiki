@@ -29,7 +29,7 @@ Le but est d’améliorer la fluidité de l’écriture et du maniement du clavi
 * Définir l’encodage visuel du score
   > Couleur du score (rouge, orange, vert) en fonction du nombre d’erreur déterminé par un seuil.
 * Choix des technologiques utilisées pour l’application
-  > Frontend, librairie
+  > Frontend, librairies
 
 ## Semaine 4
 * Maquette et architecture de l’application  
