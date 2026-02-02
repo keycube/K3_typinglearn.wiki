@@ -27,7 +27,7 @@
 
 * Technologies web (HTML, CSS, JavaScript, Node.js...)
 * Application responsive et fonctionnelle sur différents navigateurs
-* Librairies (ex : [Bootstrap](https://getbootstrap.com/), [Dexie](https://dexie.org/), [React](https://react.dev/), …)
+* Librairies et base de données (ex : [Bootstrap](https://getbootstrap.com/), [Dexie](https://dexie.org/), [React](https://react.dev/), …)
 
 ### Attentes
 
