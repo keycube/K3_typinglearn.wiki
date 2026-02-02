@@ -22,6 +22,7 @@ Une session est associée à un nom d'utilisateur qui doit être unique.
 
 L'utilisateur a fini la session alors ses résultats sont disponibles. Il est envoyé sur la page des résultats.
 
-L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponibles. S'il souhaite reprendre, son nom d'utilisateur lui est demandé et il reprend à partir du début. 
+L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponibles. S'il souhaite reprendre, son nom d'utilisateur lui est demandé et il est renvoyé au début de la session. 
 
 ### Schéma
+
