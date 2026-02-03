@@ -26,3 +26,4 @@ L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponi
 
 ### Schéma
 
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/board/Lz8OUutKonsLvHsG80RGLO/Application-web?node-id=0-1&embed-host=share" allowfullscreen></iframe>
