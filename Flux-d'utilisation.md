@@ -12,17 +12,17 @@ Avec l'option 2 il reste sur la page d'accueil.
 
 L'utilisateur a-t-il déjà réalisé une session dans le passé ?
 
-1. Oui : IL lui est demandé de rentrer son nom d'utilisateur. Ensuite, sa session débute.
+1. Oui : Il lui est demandé de rentrer son nom d'utilisateur. Ensuite, sa session débute.
 
 2. Non : Il est amené sur une page d'enregistrement où il choisit son nom d'utilisateur. Ensuite sa session débute.
 
-Une session est associée à un nom d'utilisateur qui doit être unique. 
+Une session est associée à un nom d'utilisateur qui doit être unique. Mais un nom d'utilisateur peut être associé à plusieurs sessions.
 
 **Fin de session**
 
-L'utilisateur a fini la session alors ses résultats sont disponibles. Il est envoyé sur la page des résultats.
+1. L'utilisateur a fini la session alors ses résultats sont disponibles. Il est envoyé sur la page des résultats.
 
-L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponibles. S'il souhaite reprendre, son nom d'utilisateur lui est demandé et il est renvoyé au début de la session. 
+2. L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponibles. S'il souhaite reprendre, son nom d'utilisateur lui est demandé et il est renvoyé au début de la session. 
 
 ### Schéma
 
