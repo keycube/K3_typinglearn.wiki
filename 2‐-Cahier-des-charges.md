@@ -33,10 +33,6 @@
 
 * HTML, CSS, JavaScript
 * Librairy [React](https://react.dev/) pour l'interface interactive avec le JavaScript
-
-**Backend**
-
-* Node.js pour l'exécution de JavaScript
 * [Dexie](https://dexie.org/) pour la base de données (stocker les informations des sessions précédentes) 
 
 
