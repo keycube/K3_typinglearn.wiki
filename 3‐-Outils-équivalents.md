@@ -1,3 +1,5 @@
+# Tap Touche
+
 [Tap Touche](https://www.taptouche.com/fr/)
 
 * Logiciel d’apprentissage de la dactylographie 
@@ -31,6 +33,7 @@
 * Version gratuite n'offre l'accès qu'à l'étape 1
 <img width="1242" height="669" alt="image" src="https://github.com/user-attachments/assets/6d17b1d7-40a4-4343-9383-45ecf3a13330" />
 
+# Monkey Type
 
 [Monkey Type](https://monkeytype.com/)
 
@@ -62,6 +65,7 @@
 <img width="1707" height="636" alt="image" src="https://github.com/user-attachments/assets/ee0eee74-5ff7-49fe-87ec-765b8bc44916" />
 
 
+# Typing Club
 
 [Typing Club](https://www.typingclub.com/)
 
