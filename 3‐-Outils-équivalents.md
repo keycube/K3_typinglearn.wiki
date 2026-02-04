@@ -25,8 +25,6 @@
 * Analyse précise de notre performance sur chaque exercice (précision, caractères, durée, erreurs, vitesse)
 <img width="1864" height="847" alt="image" src="https://github.com/user-attachments/assets/f141c772-c3d8-4fad-81c2-8acd8a4795f5" />
 
-
-
  **Négatif**
 
 * Concentration trop longue sur les lettres avant de taper des mots
