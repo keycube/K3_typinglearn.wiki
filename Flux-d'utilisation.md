@@ -2,25 +2,28 @@
 
 **Utilisateur veut réaliser une session de 30 minutes**
 
-Sur la page d'accueil il peut choisir : 1. de réaliser une session OU 2. de ne pas réaliser de session
+Sur la page d'accueil il put cliquer sur le bouton pour commencer la session.
 
-Avec l'option 1 il est amené sur la page de début de session.
+#### Début de session
 
-Avec l'option 2 il reste sur la page d'accueil.
+L'utilisateur entre un nom d'utilisateur. Ensuite sa session débute.
 
-**Début de session**
+**Première partie: Lettres**
 
-L'utilisateur a-t-il déjà réalisé une session dans le passé ?
+Page de présentation de la partie. Quatre exercices différents
 
-1. Oui : Il lui est demandé de rentrer son nom d'utilisateur. Ensuite, sa session débute.
 
-2. Non : Il est amené sur une page d'enregistrement où il choisit son nom d'utilisateur. Ensuite sa session débute.
 
-Une session est associée à un nom d'utilisateur qui doit être unique. Mais un nom d'utilisateur peut être associé à plusieurs sessions.
+**Deuxième partie: Mots**
+
+**Troisième partie: Phrases**
+
+
+
 
 **Fin de session**
 
-1. L'utilisateur a fini la session alors ses résultats sont disponibles. Il est envoyé sur la page des résultats.
+1. L'utilisateur a fini la session alors ses résultats sont disponibles. Il est envoyé sur la page des résultats. Il peut exporter ses résultats.
 
 2. L'utilisateur quitte avant la fin de session. Ses résultats ne sont pas disponibles. S'il souhaite reprendre, son nom d'utilisateur lui est demandé et il est renvoyé au début de la session. 
 
