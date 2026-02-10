@@ -2,7 +2,7 @@
 
 **Utilisateur veut réaliser une session de 30 minutes**
 
-Sur la page d'accueil il put cliquer sur le bouton pour commencer la session.
+Sur la page d'accueil il peut cliquer sur le bouton pour commencer la session.
 
 #### Début de session
 
