@@ -72,7 +72,7 @@ Exercices avancés
 #### Exercice 3 : Phrases
 - Suites de phrases plus ou moins longues avec de la ponctuation  
 - Retour à la ligne pour que la phrase tapée puisse rentrer dans la largeur de l’écran 
-- Publication avec GitHub Page 
+- Publication avec [GitHub Page](https://docs.github.com/fr/pages)
 
 **Livrable** : Intégration de l'exercice dans l'application et publication sur GitHub Page
 
