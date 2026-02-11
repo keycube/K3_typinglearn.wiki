@@ -24,6 +24,8 @@ L'icône du keycube dans le coin gauche de chaque page qui renvoie au site web o
 
 * La courbe du nombre de mots par minutes pour observer l'évolution tout au long de la session.
 
+* Les données peuvent également être exportées.
+
 ## Schéma
 
 [Maquette](https://www.figma.com/design/eL9CVeQ6wRac6klDrZ1wSv/Maquette?node-id=0-1&p=f&m=draw)
