@@ -23,7 +23,7 @@
 
 * Erreur : insertion, suppression, substitution
 * Le taux d'erreur sera mesuré par la distance de Levenshtein
-* Distance de Levenshtein : nombre minimal d'opérations nécessaire pour transformer une chaîne de caractères en une autre
+* [Distance de Levenshtein](https://dev.to/jmegnidro/distance-de-levenshtein-le-guide-ultime-pour-mesurer-la-similarite-textuelle-3m7f) : nombre minimal d'opérations nécessaire pour transformer une chaîne de caractères en une autre
 
 ### Courbe de performance
 
