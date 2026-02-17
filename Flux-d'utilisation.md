@@ -1,8 +1,6 @@
 ### Scénario
 
-**Utilisateur veut réaliser une session de 30 minutes**
-
-Sur la page d'accueil il peut cliquer sur le bouton pour commencer la session.
+Utilisateur veut réaliser une session de 30 minutes
 
 #### Début de session
 
